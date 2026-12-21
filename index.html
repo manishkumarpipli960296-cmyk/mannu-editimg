@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+
+<title>Mannu Video Editing</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#080d1b;
+    color:white;
+    padding:15px;
+}
+
+.container{
+    max-width:480px;
+    margin:auto;
+    text-align:center;
+}
+
+.header{
+    padding:25px 10px 15px;
+}
+
+.logo{
+    width:75px;
+    height:75px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ffb800,#ff5e00);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto auto 15px;
+    font-size:28px;
+    font-weight:bold;
+    color:#111;
+}
+
+h1{
+    font-size:29px;
+    color:#ffbd27;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#c7cbd5;
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* Circular Image Carousel */
+
+.carousel{
+    width:220px;
+    height:220px;
+    margin:25px auto;
+    border-radius:50%;
+    overflow:hidden;
+    border:5px solid #ffbd27;
+    box-shadow:0 0 25px #ffbd2760;
+    position:relative;
+}
+
+.carousel img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:none;
+}
+
+.carousel img.active{
+    display:block;
+}
+
+.dots{
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    margin-top:-10px;
+    margin-bottom:25px;
+}
+
+.dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#666;
+}
+
+.dot.active{
+    background:#ffbd27;
+}
+
+/* Services */
+
+.section{
+    background:#121d32;
+    border:1px solid #263550;
+    padding:20px;
+    border-radius:16px;
+    margin-bottom:18px;
+}
+
+.section h2{
+    color:#ffbd27;
+    font-size:21px;
+    margin-bottom:15px;
+}
+
+.services{
+    text-align:left;
+}
+
+.service{
+    background:#1b2941;
+    padding:13px;
+    border-radius:9px;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.service span{
+    color:#25d366;
+    margin-right:8px;
+}
+
+.description{
+    font-size:14px;
+    color:#d0d5df;
+    line-height:1.7;
+}
+
+/* WhatsApp */
+
+.whatsapp{
+    display:block;
+    background:#25d366;
+    color:#fff;
+    padding:17px 12px;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    text-decoration:none;
+    margin:20px 0;
+    box-shadow:0 5px 20px #25d36635;
+}
+
+.whatsapp:hover{
+    background:#1db954;
+}
+
+.note{
+    color:#aab3c4;
+    font-size:12px;
+    margin-bottom:20px;
+}
+
+.footer{
+    color:#9ca7b9;
+    font-size:12px;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <div class="logo">MV</div>
+
+        <h1>Mannu Video Editing</h1>
+
+        <p class="subtitle">
+            Professional Video Editing Services<br>
+            Make Your Videos More Attractive!
+        </p>
+
+    </header>
+
+    <!-- Circular Image Carousel -->
+
+    <div class="carousel">
+
+        <!-- Apni images ke naam yahan add karein -->
+
+        <img src="image1.jpg" class="active" alt="Video Editing Sample 1">
+
+        <img src="image2.jpg" alt="Video Editing Sample 2">
+
+        <img src="image3.jpg" alt="Video Editing Sample 3">
+
+        <img src="image4.jpg" alt="Video Editing Sample 4">
+
+    </div>
+
+    <div class="dots" id="dots"></div>
+
+    <!-- About -->
+
+    <div class="section">
+
+        <h2>About Our Editing</h2>
+
+        <p class="description">
+            Get professional video editing for your
+            social media, business and personal projects.
+            We help make your videos creative and engaging.
+        </p>
+
+    </div>
+
+    <!-- Services -->
+
+    <div class="section services">
+
+        <h2>Our Video Editing Services</h2>
+
+        <div class="service">
+            <span>✔</span> Instagram Reels Editing
+        </div>
+
+        <div class="service">
+            <span>✔</span> YouTube Video Editing
+        </div>
+
+        <div class="service">
+            <span>✔</span> Shorts Video Editing
+        </div>
+
+        <div class="service">
+            <span>✔</span> Business Promotional Videos
+        </div>
+
+        <div class="service">
+            <span>✔</span> Wedding & Event Video Editing
+        </div>
+
+        <div class="service">
+            <span>✔</span> Social Media Video Editing
+        </div>
+
+    </div>
+
+    <!-- WhatsApp Lead Button -->
+
+    <div class="section">
+
+        <h2>Want Your Video Edited?</h2>
+
+        <p class="description">
+            Contact us on WhatsApp and share
+            your video editing requirements.
+        </p>
+
+        <a class="whatsapp"
+           href="https://wa.me/919256779139?text=Hello%20Mannu%20Video%20Editing%2C%20Mujhe%20Video%20Editing%20Service%20Chahiye."
+           target="_blank">
+
+           WhatsApp Now
+
+        </a>
+
+        <p class="note">
+            Click the button to connect with us directly.
+        </p>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Mannu Video Editing. All Rights Reserved.
+    </div>
+
+</div>
+
+<script>
+
+const images = document.querySelectorAll(".carousel img");
+const dotsContainer = document.getElementById("dots");
+
+let current = 0;
+
+// Create dots
+
+images.forEach((img,index)=>{
+
+    const dot = document.createElement("div");
+
+    dot.className = index === 0 ? "dot active" : "dot";
+
+    dotsContainer.appendChild(dot);
+
+});
+
+const dots = document.querySelectorAll(".dot");
+
+// Image slider
+
+function showImage(index){
+
+    images.forEach(img=>img.classList.remove("active"));
+
+    dots.forEach(dot=>dot.classList.remove("active"));
+
+    images[index].classList.add("active");
+
+    dots[index].classList.add("active");
+
+}
+
+setInterval(()=>{
+
+    current++;
+
+    if(current >= images.length){
+        current = 0;
+    }
+
+    showImage(current);
+
+},2500);
+
+</script>
+
+</body>
+</html>
